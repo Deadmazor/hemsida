@@ -9,15 +9,13 @@ body {
 h1 {
     font-size: 2.5rem;
     color: black;
+    text-align: center;
 }
 
 h2 {
     font-size: 2.2rem;
     color: black;
-}
-
-h3 {
-    font-size: 2.2rem;
+    text-align: center;
 }
 
 p {
@@ -39,16 +37,18 @@ table {
 header {
     display: block;
     position: sticky;
+    /*Gör så headern alltid är fast högst upp på sidan även när man scrollar. */
     top: 0;
+    /*Behöver minst en av top, right, bottom eller left property för att sticky ska fungera.*/
     background-color: #759161;
-    height: 10%;
     overflow: hidden;
     /*Overflow: hidden gör så det gröna alltid syns*/
     padding-left: 15%;
+    /*"Puttar in" texten en bit in på sidan*/
 }
 
 footer {
-    display:block;
+    /*display:block;*/
     text-align: center;
     background-color: #759161;
     padding: 0.1em;
@@ -76,12 +76,12 @@ td {
 
 img {
     display: block;
+    /*Behöver display: block för att bilderna ska vara korrekt centrerade, som bilden på 
+    matematik-sidan*/
     margin: 0 auto;
-    /*max-width: 40rem;*/
     width: 50%;
     height: auto;
     margin-top: 1.5rem;
-    /*Dessa två tillsammans gör så bilderna är centrerade*/
 }
 
 .equation {
@@ -89,21 +89,26 @@ img {
     padding-right: 5em;
     margin-top: 1.5rem;
     margin-bottom: 1.5rem;
+    /*Gör så ekvationerna ligger "i mitten" av sidan.*/
     
 }
 
 .container {
     /*Används där jag vill ha ett grid*/
     display: grid;
-    /*grid-template-columns: 1fr 2fr 1.5fr 0.5fr;*/
     grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
-    top: 0;
+    /*Auto-fit gör så de sakerna jag placerar bredvid varandra när hemsidan är "stor" hamnar 
+    under varandra när sidan är "liten", så när man zoomar in får inte längre alla kolumner 
+    plats på en rad. Minmax gör så varje kolumn måste vara minst 20 rem bred och har ingen 
+    maxgräns.*/
     padding: 2rem 0;
-    margin-top: 0;
 }
 
 .content {
     grid-column-end: span 2;
+    /*Gör så content tar upp två kolumner, så när content används i en container så tar den 
+    upp två kolumner (2/3 av bredden) och den andra div-en tar upp en kolumn (1/3 av 
+    bredden).*/
 }
 
 .centerContent {
@@ -117,6 +122,7 @@ img {
 .gridimg {
     width: 80%;
     height: auto;
+    /*Används för bilderna som ska vara till höger om texten.*/
 }
 
 main {
@@ -125,43 +131,40 @@ main {
     padding: 0;
 }
 
-.containerInterest {
-    display:grid;
-    grid-template-columns: 1fr 2fr 1fr;
-    padding: 0;
-    padding-top: 1em;
-}
-
 
 nav a {
+    /*För länkarna i navigations-baren*/
     float: left;
-    display: block;
+    /*Gör så länkarna hamnar bredvid varandra i navigations-baren, istället för 
+    ovanpå varandra*/
     text-align: center;
     padding: 0.7% 1%;
     font-size: 25px;
     text-decoration: none;
-    /*Tar bort så länkarna är understrukna*/
+    /*Tar bort att länkarna är understrukna*/
 
     padding-top: 0.5em;
     padding-bottom: 0.7em;
 
     border-radius: 1em;
+    /*Gör så länkarnas border har avrundade kanter, eftersom jag längre ned 
+    gör så deras bakgrundsfärg ändras när man hover över dem*/
 
 }
 
 #facts, #interests {
     background-color: #dddddd;
-    display: block;
     top: 0;
     border: 3px solid blacK;
+    /*Ger div-en en border*/
     border-radius: 2.5em;
+    /*Gör borderns kanter avrundade*/
     margin-right: 2em;
     padding-top: 0em;
     padding-bottom: 3em;
     margin-left: 2em;
-    margin-top: 5em;
+    margin-top: 2em;
     font-size: 1.3rem;
-    align-items: center;
 
 }
 
@@ -172,35 +175,33 @@ nav a {
 #interests a:hover {
     background-color: #db8355;
     color: white;
+    /*Gör så länkarna till intressen ändrar färg och bakgrundsfärg när man hover 
+    över dem*/
 }
 
-#interests h3, #interests ul, #interests li {
+#interests ul, #interests li {
     margin-left: 0.5em;
 }
 
-#interests h3 {
+#interests h2 {
     padding-left: 0.5em;
     padding-top: 0.5em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-left: 0.5em;
+    padding-right: 1em;
+    font-size: 2.0rem;
 }
 
 #facts caption {
     padding: 0em;
     margin: 0em;
     padding-right: 1em;
+    padding-left: 0.5em;
     font-size: 2.2rem;
     font-weight: bold;
     margin-block-start: 1em;
-    /*margin-block-end: 1em;
-    margin-inline-start: 0px;
-    margin-inline-end: 0px;
-    font-weight: bold;
-    unicode-bidi: isolate;
-    display: block;*/
-}
-
-#interests h3 {
-    padding-right: 1em;
-    font-size: 2.0rem;
+    margin-block-end: 1em;
 }
 
 #facts th, #facts
@@ -231,19 +232,13 @@ td, #facts table {
     }
 }
 
-/*De två ovan sätter så det blir ett sicksack-mönster med bakgrunden i faktarutan.*/
+/*De två ovan är nästade så bakgrundens färg får ett sicksack-mönster faktarutan.*/
 
 
 nav a:hover, footer a:hover {
     background-color: #db8355;
     color: white;
-}
-
-
-#top {
-    text-align: center;
-    height: 20%;
-    display: block;
-    overflow: hidden;
+    /*Ändrar färgen på texten av och bakgrunden till länkarna i navigations-baren när 
+    man hover över dem*/
 }
 
