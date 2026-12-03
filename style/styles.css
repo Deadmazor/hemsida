@@ -3,7 +3,8 @@ body {
     background-color: white;
     font-size: 1.3rem;
     font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.5;
+    line-height: 1.8;
+    /*Stor line height för att underlätta för folk med dyslexi.*/
 }
 
 h1 {
@@ -12,10 +13,19 @@ h1 {
     text-align: center;
 }
 
-h2 {
+.subinterest h1 {
     font-size: 2.2rem;
     color: black;
     text-align: center;
+    /*Gör så huvudrubrikerna i sidorna om mina specifika intressen är lite mindre än 
+    huvudrubrikerna i de andra sidorna*/
+}
+
+h2 {
+    color: black;
+    text-align: center;
+    padding-right: 1em;
+    padding-left: 0.5em;
 }
 
 p {
@@ -59,6 +69,10 @@ footer {
 
 footer p {
     padding: 0 0.5rem;
+}
+
+footer a {
+    color: #0000D1;
 }
 
 dl {
@@ -143,6 +157,8 @@ nav a {
     text-decoration: none;
     /*Tar bort att länkarna är understrukna*/
 
+    color: #0000D1;
+
     padding-top: 0.5em;
     padding-bottom: 0.7em;
 
@@ -168,12 +184,8 @@ nav a {
 
 }
 
-#interests a {
-    text-decoration: none;
-}
-
 #interests a:hover {
-    background-color: #db8355;
+    background-color: #D6733D;
     color: white;
     /*Gör så länkarna till intressen ändrar färg och bakgrundsfärg när man hover 
     över dem*/
@@ -184,22 +196,16 @@ nav a {
 }
 
 #interests h2 {
-    padding-left: 0.5em;
     padding-top: 0.5em;
     margin-block-start: 1em;
     margin-block-end: 1em;
     margin-left: 0.5em;
-    padding-right: 1em;
     font-size: 2.0rem;
 }
 
-#facts caption {
-    padding: 0em;
+#facts h2 {
     margin: 0em;
-    padding-right: 1em;
-    padding-left: 0.5em;
     font-size: 2.2rem;
-    font-weight: bold;
     margin-block-start: 1em;
     margin-block-end: 1em;
 }
@@ -220,12 +226,12 @@ td, #facts table {
     /*Så det är en linje som separerar de två elementen på varje rad*/
 }
 
+
 #facts tr:nth-child(odd) {
     td:nth-child(even) {
         background-color: white;
     }
 }
-
 #facts tr:nth-child(even) {
     td:nth-child(odd) {
         background-color: white;
@@ -236,9 +242,8 @@ td, #facts table {
 
 
 nav a:hover, footer a:hover {
-    background-color: #db8355;
+    background-color: #D6733D;
     color: white;
-    /*Ändrar färgen på texten av och bakgrunden till länkarna i navigations-baren när 
-    man hover över dem*/
+    /*Ändrar färgen på texten av och bakgrunden till länkarna när man hover över dem*/
 }
 
