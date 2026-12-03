@@ -1,17 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="sv">
 
 <head>
     <meta name="viewport" content="width=device-width" , initial-scale=1.0>
     <title>Hem</title>
     <link rel="stylesheet" href="style/styles.css">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <!--<link rel="manifest" href="img/site.webmanifest">-->
     <!--Använde hemsidan https://favicon.io/favicon-generator/ för att generera en 
     favicon, laddade ned filerna jag genererade, lade in dem i root folder och lade 
     in denna HTML-kod för att få rätt ikon för rätt device.-->
+    <!--Valde att inte använda mig av någon manifest-link, eftersom jag inte är helt 
+    säker på att jag förstår dess funktion. Om jag förstår rätt så säger den åt datorn 
+    att spara ner vissa filer i sin cache så de är tillgängliga även när datorn är 
+    offline, så sidans favicon kan visas även när man tappar internet connection. 
+    Jag är dock inte helt säker på detta, så jag väljer att inte använda mig av den 
+    funktionen.-->
 </head>
 
 <!--Shift alt f för att formatera koden, bara en påminnelse till mig själv-->
@@ -67,11 +73,9 @@
             </div>
             <div>
                 <div id="facts">
+                    <h2>Korta fakta</h2>
                     <!--Ny div med tabellen på sidans högra del.-->
                     <table>
-                        <caption>
-                            Korta fakta
-                        </caption>
                         <tr>
                             <td>
                                 Namn
