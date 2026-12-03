@@ -50,7 +50,7 @@ header {
     /*Gör så headern alltid är fast högst upp på sidan även när man scrollar. */
     top: 0;
     /*Behöver minst en av top, right, bottom eller left property för att sticky ska fungera.*/
-    background-color: #759161;
+    background-color: #7A9966;
     overflow: hidden;
     /*Overflow: hidden gör så det gröna alltid syns*/
     padding-left: 15%;
@@ -60,19 +60,24 @@ header {
 footer {
     /*display:block;*/
     text-align: center;
-    background-color: #759161;
+    background-color: #7A9966;
     padding: 0.1em;
     margin-top: 1.5em;
     margin-bottom: 0;
     padding: 1.5rem 0.1rem;
 }
 
-footer p {
-    padding: 0 0.5rem;
+a {
+    color: #000094;
 }
 
-footer a {
-    color: #0000D1;
+a:visited {
+    color: #320E53;
+    /*För att behålla kontrasten mellan bakgrunden och länkarna.*/
+}
+
+footer p {
+    padding: 0 0.5rem;
 }
 
 dl {
@@ -157,7 +162,6 @@ nav a {
     text-decoration: none;
     /*Tar bort att länkarna är understrukna*/
 
-    color: #0000D1;
 
     padding-top: 0.5em;
     padding-bottom: 0.7em;
