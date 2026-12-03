@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width" , initial-scale=1.0>
     <title>Skrivande</title>
     <link rel="stylesheet" href="style/styles.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <!--Använde hemsidan https://favicon.io/favicon-generator/ för att generera en 
+    favicon, laddade ned filerna jag genererade, lade in dem i root folder och lade 
+    in denna HTML-kod för att få rätt ikon för rätt device.-->
 </head>
 
 <body>
@@ -17,8 +24,15 @@
     </header>
     <main>
         <div class="container">
+            <!--Återanvänder "container"-klassen för att placera sidans bild till höger om 
+            texten. Använder dock inte "content"-klassen för texten, eftersom texten då hade 
+            tagit upp 2/3 av sidans bredd och bildens div bara 1/3, men jag vill att de 
+            ska ta lika mycket plats-->
             <div>
-                <h2 style="text-align:center">Skrivande</h2>
+                <h2>Skrivande</h2>
+                <!--Väljer att ha mina intressers huvudrubriker som h2, eftersom de fungerar som
+                "underrubriker" till "huvudrubriken" som är "Intressen", skillnaden är bara att 
+                de är på separata sidor än "Intressen".-->
                 <p>
                     Som journalist är det klart att jag har ett stort intresse för att skriva.
                     Jag har skrivit allt från korta historier till recensioner till dikter
@@ -37,7 +51,9 @@
                 <button id="randomBtn">Slumpa nytt intresse</button>
             </div>
             <div class="centerContent">
-                <img class="gridimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Person_writing_in_cursive.jpg?width=640" alt="Person som skriver i skrivstil.">
+                <img class="gridimg"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Person_writing_in_cursive.jpg?width=640"
+                    alt="Person som skriver i skrivstil.">
             </div>
         </div>
     </main>
@@ -47,6 +63,8 @@
             <a href="https://commons.wikimedia.org/wiki/File:Person_writing_in_cursive.jpg">Foto från Wikimedia
                 Commons</a> (Jiafei Slay Queen, CC0).
         </p>
+        <!--Placerar länken till materialet jag använt i samma paragraf som texten med 
+        info om studentprojektet, så sidans footer inte tar upp för mycket plats-->
     </footer>
     <script src="script.js"></script>
 </body>
