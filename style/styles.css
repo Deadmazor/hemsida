@@ -189,7 +189,7 @@ nav a {
 }
 
 #interests a:hover {
-    background-color: #D6733D;
+    background-color: #5035D4;
     color: white;
     /*Gör så länkarna till intressen ändrar färg och bakgrundsfärg när man hover 
     över dem*/
@@ -246,7 +246,7 @@ td, #facts table {
 
 
 nav a:hover, footer a:hover {
-    background-color: #D6733D;
+    background-color: #5035D4;
     color: white;
     /*Ändrar färgen på texten av och bakgrunden till länkarna när man hover över dem*/
 }
