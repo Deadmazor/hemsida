@@ -103,6 +103,11 @@ img {
     margin-top: 1.5rem;
 }
 
+#queueimg {
+    width: 15rem;
+    height: auto;
+}
+
 .equation {
     padding-left: 5em;
     padding-right: 5em;
